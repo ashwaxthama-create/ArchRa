@@ -1,0 +1,9 @@
+{
+  "name": "Life OS 2027",
+  "short_name": "Life OS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b121b",
+  "theme_color": "#101923",
+  "description": "Personal productivity and life execution dashboard"
+}
